@@ -1,10 +1,10 @@
-# octocat.github.io
+# Git-Credential-Manager-for-Mac-and-Linux
 
-GitHub Pages repository fork from upstream open-source work.
+Git Credential Manager for Mac and Linux stores credentials for Git version control securely.
 
 ## Upstream & License
-- Upstream repository: [octocat/octocat.github.io](https://github.com/octocat/octocat.github.io)
-- Please refer to the upstream repository for original authorship and licensing terms.
+- Upstream repository: [microsoft/Git-Credential-Manager-for-Mac-and-Linux](https://github.com/microsoft/Git-Credential-Manager-for-Mac-and-Linux)
+- See the repository `LICENSE` file for full upstream licensing terms and copyright notices.
 
 ## Repository Sign
 - Fork and local documentation maintained by **asciias** (`santo-git-glitch`).
